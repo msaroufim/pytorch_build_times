@@ -5,6 +5,12 @@ powerful gaming desktop (not a server machine).
 
 It specifically looks at file level compilation metrics to identify the biggest offenders
 
+Artifacts:
+- ninja_tasks_sorted.txt
+- ninja_trace.json (load in chrome://tracing)
+- ninja_build_logs.zip (.ninja_log + .ninja_deps + trace)
+
+
 System info (from `neofetch`):
 - OS: Pop!_OS 24.04 LTS x86_64
 - Host: MS-7E51 1.0
@@ -21,8 +27,3 @@ System info (from `neofetch`):
 - GPU: NVIDIA GeForce RTX 4090
 - GPU: AMD ATI 71:00.0 Device 13c0
 - Memory: 7580MiB / 61831MiB
-
-Artifacts:
-- ninja_tasks_sorted.txt
-- ninja_trace.json (load in chrome://tracing)
-- ninja_build_logs.zip (.ninja_log + .ninja_deps + trace)
