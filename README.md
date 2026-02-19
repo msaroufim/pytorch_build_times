@@ -3,6 +3,8 @@
 This repo looks at how long it takes to build PyTorch from source on a
 powerful gaming desktop (not a server machine).
 
+It specifically looks at file level compilation metrics to identify the biggest offenders
+
 System info (from `neofetch`):
 - OS: Pop!_OS 24.04 LTS x86_64
 - Host: MS-7E51 1.0
